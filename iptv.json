@@ -1,21 +1,14 @@
 {
-  "update_time": "2026-12-13 09:30:54",
-  "update_timestamp": 1797154254,
-  "total_sources": 2,
-  "total_streams": 2,
+  "update_time": "2026-12-14 09:56:55",
+  "update_timestamp": 1797242215,
+  "total_sources": 1,
+  "total_streams": 1,
   "sources": {
     "bjctcc": [
       {
         "ip": "43.138.5.183:10001",
         "multicast": "225.1.8.36:8002",
-        "latency_ms": 5687.79
-      }
-    ],
-    "bjcmcc": [
-      {
-        "ip": "223.72.47.109:4022",
-        "multicast": "228.1.1.128:8001",
-        "latency_ms": 5896.75
+        "latency_ms": 5693.1
       }
     ]
   }
