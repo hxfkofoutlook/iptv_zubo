@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-25 02:30:48",
-  "update_timestamp": 1798165848,
+  "update_time": "2026-12-26 02:06:04",
+  "update_timestamp": 1798250764,
   "total_sources": 1,
   "total_streams": 1,
   "sources": {
@@ -8,7 +8,7 @@
       {
         "ip": "43.138.5.183:10001",
         "multicast": "225.1.8.36:8002",
-        "latency_ms": 5649.13
+        "latency_ms": 5800.33
       }
     ]
   }
